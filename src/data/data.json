@@ -1,0 +1,121 @@
+{
+  "profile": {
+    "name": "Atish Kumar",
+    "title": "Aspiring Entrepreneur & Developer",
+    "bio": "Driven by a passion for entrepreneurship & AI",
+    "photoText": "User Photo Placeholder",
+    "photoUrl": "/uploads/1771150279623_Gemini_Generated_Image_lnc6n5lnc6n5lnc.png"
+  },
+  "about": {
+    "title": "Vision & Thoughts",
+    "description": "I believe growth begins in the mind. Driven by a strong passion for entrepreneurship, with a deep interest in building impactful ventures. Learning core business skills from top performers, sharpening critical thinking, and collaborating with cutting-edge AI tools."
+  },
+  "education": [
+    {
+      "degree": "B.Sc in Hotel & Hospitality Administration",
+      "institution": "IHM Hajipur (IGNOU)",
+      "year": "2021 — 2024",
+      "grade": "CGPA: 7.52",
+      "id": "edu1"
+    }
+  ],
+  "experience": [
+    {
+      "role": "B.D.A in Sales",
+      "company": "Thrillophilia",
+      "period": "May 2024 – Oct 2024",
+      "desc": [
+        "Improved communication skills in an intense environment.",
+        "Developed and maintained strong relationships with customers."
+      ],
+      "id": "exp1"
+    },
+    {
+      "role": "F Intern",
+      "company": "IBIS Hotels, Aerocity, New Delhi",
+      "period": "July 2022 – Nov 2022",
+      "desc": [
+        "Worked in all 4 major departments of the hotel.",
+        "Received appreciation in the Front Office by the Manager."
+      ],
+      "id": "exp2"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Adaptability",
+      "icon": "Users",
+      "id": "sk1"
+    },
+    {
+      "name": "Critical Thinking",
+      "icon": "Brain",
+      "id": "sk2"
+    },
+    {
+      "name": "AI Vibe Coding",
+      "icon": "Zap",
+      "id": "sk3"
+    },
+    {
+      "name": "Web Development",
+      "icon": "Code",
+      "id": "sk4"
+    },
+    {
+      "name": "Persistence",
+      "icon": "Clock",
+      "id": "sk5"
+    },
+    {
+      "name": "Copywriting",
+      "icon": "BookOpen",
+      "id": "sk6"
+    },
+    {
+      "name": "Integrity & Punctuality",
+      "icon": "Clock",
+      "id": "sk7"
+    }
+  ],
+  "projects": [
+    {
+      "title": "AI Portfolio",
+      "category": "Web App",
+      "description": "A futuristic portfolio website with scroll-linked animations.",
+      "id": "prj1",
+      "photoUrl": "/uploads/1771150356383_Logos_(10).jpg"
+    },
+    {
+      "title": "EcoTracker",
+      "category": "Mobile App",
+      "description": "Sustainability tracking app with gamification elements.",
+      "id": "prj2",
+      "photoUrl": "/uploads/1771150361859_Logos_(7).jpg"
+    },
+    {
+      "title": "CryptoDash",
+      "category": "Dashboard",
+      "description": "Real-time cryptocurrency analytics dashboard.",
+      "id": "prj3",
+      "photoUrl": ""
+    }
+  ],
+  "hobbies": {
+    "title": "Life Beyond Code",
+    "items": [
+      {
+        "title": "Entrepreneurship",
+        "subtitle": "Building the future with AI",
+        "quote": "The best way to predict the future is to create it.",
+        "id": "hob1"
+      },
+      {
+        "title": "Mindfulness",
+        "subtitle": "Meditation & Deep Thinking",
+        "quote": "Self-help books keeps the mind sharp and the vision clear.",
+        "id": "hob2"
+      }
+    ]
+  }
+}
